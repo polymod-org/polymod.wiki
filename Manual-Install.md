@@ -1,6 +1,6 @@
 ## Precursor
 1. Go to a path / directory which you are happy cloning (git) things into
-2. `git clone https://github.com/polyglot-mod/polyglot.git`
+2. `git clone https://github.com/polymod-org/polymod.git`
 
 
 ## Chromium-based
@@ -11,4 +11,4 @@
 5. Refresh tabs with supported apps / relaunch your browser
 
 ## Firefox
-Polyglot does not currently support Firefox.
+Polymod does not currently support Firefox.
